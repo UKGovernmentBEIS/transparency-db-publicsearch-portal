@@ -7528,4 +7528,8 @@
   margin-right: 10px;
 }
 
+.render-newlines  {
+  white-space: pre-line;
+}
+
 /*# sourceMappingURL=application.css.map */
